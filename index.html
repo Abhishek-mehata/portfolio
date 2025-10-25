@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Abhishek - Developer Portfolio</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Devicon Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <div class="left">Abhi's Portfolio</div>
+        <div class="right">
+          <ul>
+            <li><a href="#learning">Learning</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="firstSection">
+        <div class="leftSection">
+          <div class="intro">
+            Hi, my name is <span class="purple">Abhishek</span>
+            <div>and I am a passionate</div>
+            <span id="element"></span>
+          </div>
+
+          <div class="buttons">
+            <a class="btn resume" href="resume.pdf" download>Download Resume</a>
+            <a
+              class="btn github"
+              href="https://github.com/Abhishek-mehata"
+              target="_blank"
+              rel="noopener"
+              >Visit GitHub</a
+            >
+          </div>
+        </div>
+
+        <div class="rightSection">
+          <img src="./workspace.png" alt="Developer workspace" loading="lazy" />
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- Learning Experience (only HTML, CSS, JS, React, TailwindCSS) -->
+      <section class="secondSection" id="learning">
+        <span class="text-gray">What I have learned so far</span>
+        <h1>Learning Experience</h1>
+
+        <div class="box">
+          <div class="vertical">
+            <i
+              class="image-top devicon-html5-plain colored"
+              aria-hidden="true"
+            ></i>
+            <div class="vertical-title">HTML</div>
+            <div class="vertical-desc">
+              Built semantic, accessible pages with HTML5 elements, forms, and
+              SEO-friendly structure.
+            </div>
+          </div>
+
+          <div class="vertical">
+            <i
+              class="image-top devicon-css3-plain colored"
+              aria-hidden="true"
+            ></i>
+            <div class="vertical-title">CSS</div>
+            <div class="vertical-desc">
+              Styled responsive layouts with Flexbox/Grid, animations, and
+              reusable component styles.
+            </div>
+          </div>
+
+          <div class="vertical">
+            <i
+              class="image-top devicon-javascript-plain colored"
+              aria-hidden="true"
+            ></i>
+            <div class="vertical-title">JavaScript</div>
+            <div class="vertical-desc">
+              DOM manipulation, ES6+, async/await, fetch APIs, and interactive
+              UI patterns.
+            </div>
+          </div>
+
+          <div class="vertical">
+            <i
+              class="image-top devicon-react-original colored"
+              aria-hidden="true"
+            ></i>
+            <div class="vertical-title">React.js</div>
+            <div class="vertical-desc">
+              Built SPA components with hooks, state management, routing, and
+              API-driven UIs.
+            </div>
+          </div>
+
+          <div class="vertical">
+            <i
+              class="image-top devicon-tailwindcss-original colored"
+              aria-hidden="true"
+            ></i>
+            <div class="vertical-title">Tailwind CSS</div>
+            <div class="vertical-desc">
+              Created fast, responsive UIs with utility-first classes, custom
+              themes, and dark mode.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- Contact Me -->
+      <section class="contactSection" id="contact">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h1>Contact Me</h1>
+            <p class="text-gray">
+              You can type details here but unfortunately this won't work. But
+              don't worry if I build your form that will work.
+            </p>
+            <div class="contact-card">
+              <p>
+                Prefer email?
+                <a href="mailto:youremail@example.com" class="link"
+                  >youremail@example.com</a
+                >
+              </p>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contactForm">
+            <!-- Honeypot -->
+            <input
+              type="text"
+              name="company"
+              tabindex="-1"
+              autocomplete="off"
+              class="hp"
+              aria-hidden="true"
+              disabled
+            />
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="name">Your Name</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  placeholder="John Doe"
+                  autocomplete="name"
+                  required
+                  minlength="2"
+                  disabled
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                />
+              </div>
+
+              <div class="form-field full">
+                <label for="subject">Subject</label>
+                <input
+                  id="subject"
+                  name="subject"
+                  type="text"
+                  placeholder="Let’s work together"
+                />
+              </div>
+
+              <div class="form-field full">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  placeholder="Tell me about your project..."
+                  required
+                  minlength="10"
+                  disabled
+                ></textarea>
+              </div>
+            </div>
+
+            <input
+              type="hidden"
+              name="_subject"
+              value="New message from portfolio"
+            />
+
+            <div class="actions">
+              <button class="btn" id="send-btn">Send Message</button>
+              <p class="form-status" id="form-status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer">
+        <div class="footer-one">Thanks For Visiting</div>
+        <div class="footer-rights">
+          Copyright &#169; Abhishek Mehata | All rights reserved
+        </div>
+      </div>
+    </footer>
+
+    <!-- typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+      const typed = new Typed("#element", {
+        strings: [
+          "Web Developer",
+          "JavaScript Enthusiast",
+          "React Developer",
+          "Tailwind CSS Fan",
+        ],
+        typeSpeed: 55,
+        backSpeed: 30,
+        backDelay: 900,
+        loop: true,
+      });
+    </script>
+  </body>
+</html>
